@@ -1,20 +1,23 @@
 # KubeHive free blocklist
 
 Attacking IP addresses seen by our own honeypot sensors in several regions over the last 7 days: the
-956 with the highest score. Research scanners are never listed. Updated every day.
+402 with the highest score. Research scanners are never listed. Updated every day.
 
 - **List:** [`kubehive.txt`](kubehive.txt), one address per line, ready for a firewall, ipset or a SIEM.
 - **Why an address is listed:** `https://kubehive.net/ip/<address>` shows what it did, when, against which services.
 - **False positive?** https://kubehive.net/delist
-- **More:** service lists (SSH, RDP, NAS, VPN...), other firewall formats and an API at https://kubehive.net/lists
+- **What attackers type:** https://kubehive.net/scripts, real sessions explained step by step.
+- **More:** service lists (SSH, RDP, NAS, VPN...), other firewall formats and an API, free, at https://kubehive.net/lists
 
-## Yesterday (2026-12-12)
+KubeHive is a personal project: no ads, nothing for sale.
+
+## Yesterday (2026-12-13)
 
 | | |
 |---|---|
-| Attacking IPs | 1,040 |
-| New attacking IPs | 681 |
-| New malware files | 0 |
+| Attacking IPs | 1,162 |
+| New attacking IPs | 749 |
+| New malware files | 4 |
 
 Every day in detail: https://kubehive.net/daily
 
@@ -22,4 +25,4 @@ Every day in detail: https://kubehive.net/daily
 
 CC BY 4.0: free to use, also commercially, citing "KubeHive (https://kubehive.net)".
 
-Last update: 2026-12-13 18:46 UTC
+Last update: 2026-12-14 02:30 UTC
