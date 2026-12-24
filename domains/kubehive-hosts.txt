@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 71 names - built 2026-12-22 21:06 UTC
+# KubeHive domain blocklist (all) - 87 names - built 2026-12-23 07:45 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -6,6 +6,7 @@
 0.0.0.0 916downloader.xyz
 0.0.0.0 abcquality.online
 0.0.0.0 ankhcore.app
+0.0.0.0 apextune.vip
 0.0.0.0 arazpaay.online
 0.0.0.0 atharpanel.store
 0.0.0.0 audiotwin.link
@@ -14,6 +15,7 @@
 0.0.0.0 betflix321.online
 0.0.0.0 bobayptg.top
 0.0.0.0 bordereauxleo.cloud
+0.0.0.0 bot-trading.shop
 0.0.0.0 bravemeadow.icu
 0.0.0.0 carplayvideo.app
 0.0.0.0 chayform.site
@@ -22,7 +24,9 @@
 0.0.0.0 cogworkdynamics.live
 0.0.0.0 discomoney.xyz
 0.0.0.0 driftwillow.cyou
+0.0.0.0 esteam.vip
 0.0.0.0 facinaty.online
+0.0.0.0 fafabong56.top
 0.0.0.0 fafabong57.top
 0.0.0.0 fahimahomadshihab.site
 0.0.0.0 fancyworks.site
@@ -37,9 +41,11 @@
 0.0.0.0 getsv1.top
 0.0.0.0 gommes.online
 0.0.0.0 grimmlabs.tech
+0.0.0.0 gsm593servercloud.top
 0.0.0.0 herskinritual.buzz
 0.0.0.0 hzgj.vip
 0.0.0.0 idlewave.xyz
+0.0.0.0 indiangirls18ksk.cyou
 0.0.0.0 ineasy.site
 0.0.0.0 instagrarn.space
 0.0.0.0 joox.site
@@ -50,11 +56,14 @@
 0.0.0.0 mart3user8936-walmats.live
 0.0.0.0 minhasecretariadaflavia.online
 0.0.0.0 mixfinds.shop
+0.0.0.0 mloto188.club
 0.0.0.0 mloto188.link
+0.0.0.0 mutuelscreemwoupapsdur.site
 0.0.0.0 neuroavatar.shop
 0.0.0.0 nskannallezy.site
-0.0.0.0 nuutslag.site
 0.0.0.0 openhand.space
+0.0.0.0 ozzle.app
+0.0.0.0 palace-casino.fun
 0.0.0.0 pcupdate.space
 0.0.0.0 randomngon.click
 0.0.0.0 rechargeinbox.online
@@ -62,15 +71,22 @@
 0.0.0.0 rgwr.net
 0.0.0.0 rosaclothes.cloud
 0.0.0.0 sgcode.app
+0.0.0.0 shoproman.net
+0.0.0.0 simpleboosts.xyz
 0.0.0.0 spotube.store
 0.0.0.0 storagecentermonitor.org
 0.0.0.0 streamershub.online
+0.0.0.0 sunbox.website
 0.0.0.0 sv1.website
+0.0.0.0 tech-server.shop
 0.0.0.0 tgtopone.app
 0.0.0.0 thedrownedworld.xyz
 0.0.0.0 tipsaffiliate.shop
 0.0.0.0 toklob.online
+0.0.0.0 trx1.lol
 0.0.0.0 tzurix.tech
+0.0.0.0 vinceconsulting.top
 0.0.0.0 vipboost.site
 0.0.0.0 wbhhduuje.click
+0.0.0.0 xn--b3c8aa4bxb3ar8gg9f.online
 0.0.0.0 yanemamont.space
