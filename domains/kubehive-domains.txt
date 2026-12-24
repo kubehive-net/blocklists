@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 71 names - built 2026-12-22 21:06 UTC
+# KubeHive domain blocklist (all) - 87 names - built 2026-12-23 07:45 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -6,6 +6,7 @@
 916downloader.xyz
 abcquality.online
 ankhcore.app
+apextune.vip
 arazpaay.online
 atharpanel.store
 audiotwin.link
@@ -14,6 +15,7 @@ bepxs.online
 betflix321.online
 bobayptg.top
 bordereauxleo.cloud
+bot-trading.shop
 bravemeadow.icu
 carplayvideo.app
 chayform.site
@@ -22,7 +24,9 @@ clawsy.app
 cogworkdynamics.live
 discomoney.xyz
 driftwillow.cyou
+esteam.vip
 facinaty.online
+fafabong56.top
 fafabong57.top
 fahimahomadshihab.site
 fancyworks.site
@@ -37,9 +41,11 @@ gcash.fun
 getsv1.top
 gommes.online
 grimmlabs.tech
+gsm593servercloud.top
 herskinritual.buzz
 hzgj.vip
 idlewave.xyz
+indiangirls18ksk.cyou
 ineasy.site
 instagrarn.space
 joox.site
@@ -50,11 +56,14 @@ mafoundation.net
 mart3user8936-walmats.live
 minhasecretariadaflavia.online
 mixfinds.shop
+mloto188.club
 mloto188.link
+mutuelscreemwoupapsdur.site
 neuroavatar.shop
 nskannallezy.site
-nuutslag.site
 openhand.space
+ozzle.app
+palace-casino.fun
 pcupdate.space
 randomngon.click
 rechargeinbox.online
@@ -62,15 +71,22 @@ rezillikler.online
 rgwr.net
 rosaclothes.cloud
 sgcode.app
+shoproman.net
+simpleboosts.xyz
 spotube.store
 storagecentermonitor.org
 streamershub.online
+sunbox.website
 sv1.website
+tech-server.shop
 tgtopone.app
 thedrownedworld.xyz
 tipsaffiliate.shop
 toklob.online
+trx1.lol
 tzurix.tech
+vinceconsulting.top
 vipboost.site
 wbhhduuje.click
+xn--b3c8aa4bxb3ar8gg9f.online
 yanemamont.space
