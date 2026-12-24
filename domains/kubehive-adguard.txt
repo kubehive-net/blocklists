@@ -2,13 +2,14 @@
 ! Description: Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 ! Homepage: https://kubehive.net/lists#domains
 ! Expires: 1 day
-! Last modified: 2026-12-22T21:06:27+00:00
-! KubeHive domain blocklist (all) - 71 names - built 2026-12-22 21:06 UTC
+! Last modified: 2026-12-23T07:45:00+00:00
+! KubeHive domain blocklist (all) - 87 names - built 2026-12-23 07:45 UTC
 ! False positive? https://kubehive.net/delist
 ! Licence: CC BY 4.0
 ||916downloader.xyz^
 ||abcquality.online^
 ||ankhcore.app^
+||apextune.vip^
 ||arazpaay.online^
 ||atharpanel.store^
 ||audiotwin.link^
@@ -17,6 +18,7 @@
 ||betflix321.online^
 ||bobayptg.top^
 ||bordereauxleo.cloud^
+||bot-trading.shop^
 ||bravemeadow.icu^
 ||carplayvideo.app^
 ||chayform.site^
@@ -25,7 +27,9 @@
 ||cogworkdynamics.live^
 ||discomoney.xyz^
 ||driftwillow.cyou^
+||esteam.vip^
 ||facinaty.online^
+||fafabong56.top^
 ||fafabong57.top^
 ||fahimahomadshihab.site^
 ||fancyworks.site^
@@ -40,9 +44,11 @@
 ||getsv1.top^
 ||gommes.online^
 ||grimmlabs.tech^
+||gsm593servercloud.top^
 ||herskinritual.buzz^
 ||hzgj.vip^
 ||idlewave.xyz^
+||indiangirls18ksk.cyou^
 ||ineasy.site^
 ||instagrarn.space^
 ||joox.site^
@@ -53,11 +59,14 @@
 ||mart3user8936-walmats.live^
 ||minhasecretariadaflavia.online^
 ||mixfinds.shop^
+||mloto188.club^
 ||mloto188.link^
+||mutuelscreemwoupapsdur.site^
 ||neuroavatar.shop^
 ||nskannallezy.site^
-||nuutslag.site^
 ||openhand.space^
+||ozzle.app^
+||palace-casino.fun^
 ||pcupdate.space^
 ||randomngon.click^
 ||rechargeinbox.online^
@@ -65,15 +74,22 @@
 ||rgwr.net^
 ||rosaclothes.cloud^
 ||sgcode.app^
+||shoproman.net^
+||simpleboosts.xyz^
 ||spotube.store^
 ||storagecentermonitor.org^
 ||streamershub.online^
+||sunbox.website^
 ||sv1.website^
+||tech-server.shop^
 ||tgtopone.app^
 ||thedrownedworld.xyz^
 ||tipsaffiliate.shop^
 ||toklob.online^
+||trx1.lol^
 ||tzurix.tech^
+||vinceconsulting.top^
 ||vipboost.site^
 ||wbhhduuje.click^
+||xn--b3c8aa4bxb3ar8gg9f.online^
 ||yanemamont.space^
