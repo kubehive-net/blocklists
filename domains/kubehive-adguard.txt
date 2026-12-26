@@ -2,8 +2,8 @@
 ! Description: Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 ! Homepage: https://kubehive.net/lists#domains
 ! Expires: 1 day
-! Last modified: 2026-12-24T07:38:26+00:00
-! KubeHive domain blocklist (all) - 99 names - built 2026-12-24 07:38 UTC
+! Last modified: 2026-12-25T07:40:10+00:00
+! KubeHive domain blocklist (all) - 110 names - built 2026-12-25 07:40 UTC
 ! False positive? https://kubehive.net/delist
 ! Licence: CC BY 4.0
 ||916downloader.xyz^
@@ -16,6 +16,7 @@
 ||atharpanel.store^
 ||audiotwin.link^
 ||ayymardesk.online^
+||bepxl.online^
 ||bepxs.online^
 ||betflix321.online^
 ||bobayptg.top^
@@ -29,6 +30,7 @@
 ||clickfix.fun^
 ||cogworkdynamics.live^
 ||competitii.online^
+||d77cf.com^
 ||discomoney.xyz^
 ||driftwillow.cyou^
 ||esteam.vip^
@@ -45,10 +47,16 @@
 ||fizbase.org^
 ||frgblx.xyz^
 ||fuxresell.xyz^
+||gamebonusbox.site^
 ||gcash.fun^
+||genzsmm.site^
 ||getsv1.top^
+||ggzjjk.top^
+||ghnorua.space^
+||giftcardbalancechecker.store^
 ||goglesa.shop^
 ||gommes.online^
+||goodshepherdsloanil.org^
 ||grimmlabs.tech^
 ||gsm593servercloud.top^
 ||herskinritual.buzz^
@@ -72,10 +80,12 @@
 ||mloto188.link^
 ||mutuelscreemwoupapsdur.site^
 ||neuroavatar.shop^
+||nilsgoodshep.org^
 ||nskannallezy.site^
 ||openhand.space^
 ||ozzle.app^
 ||palace-casino.fun^
+||paradice.lol^
 ||parstokathizmetler.online^
 ||pcupdate.space^
 ||puppys.click^
@@ -98,6 +108,7 @@
 ||thedrownedworld.xyz^
 ||tipsaffiliate.shop^
 ||toklob.online^
+||topicone.shop^
 ||trx1.lol^
 ||tzurix.tech^
 ||vinceconsulting.top^
