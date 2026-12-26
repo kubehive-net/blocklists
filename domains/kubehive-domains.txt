@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 99 names - built 2026-12-24 07:38 UTC
+# KubeHive domain blocklist (all) - 110 names - built 2026-12-25 07:40 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -13,6 +13,7 @@ aspthx26x.sbs
 atharpanel.store
 audiotwin.link
 ayymardesk.online
+bepxl.online
 bepxs.online
 betflix321.online
 bobayptg.top
@@ -26,6 +27,7 @@ clawsy.app
 clickfix.fun
 cogworkdynamics.live
 competitii.online
+d77cf.com
 discomoney.xyz
 driftwillow.cyou
 esteam.vip
@@ -42,10 +44,16 @@ fgchh.live
 fizbase.org
 frgblx.xyz
 fuxresell.xyz
+gamebonusbox.site
 gcash.fun
+genzsmm.site
 getsv1.top
+ggzjjk.top
+ghnorua.space
+giftcardbalancechecker.store
 goglesa.shop
 gommes.online
+goodshepherdsloanil.org
 grimmlabs.tech
 gsm593servercloud.top
 herskinritual.buzz
@@ -69,10 +77,12 @@ mloto188.club
 mloto188.link
 mutuelscreemwoupapsdur.site
 neuroavatar.shop
+nilsgoodshep.org
 nskannallezy.site
 openhand.space
 ozzle.app
 palace-casino.fun
+paradice.lol
 parstokathizmetler.online
 pcupdate.space
 puppys.click
@@ -95,6 +105,7 @@ tgtopone.app
 thedrownedworld.xyz
 tipsaffiliate.shop
 toklob.online
+topicone.shop
 trx1.lol
 tzurix.tech
 vinceconsulting.top
