@@ -2,8 +2,8 @@
 ! Description: Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 ! Homepage: https://kubehive.net/lists#domains
 ! Expires: 1 day
-! Last modified: 2026-12-25T07:40:10+00:00
-! KubeHive domain blocklist (all) - 110 names - built 2026-12-25 07:40 UTC
+! Last modified: 2026-12-26T07:37:54+00:00
+! KubeHive domain blocklist (all) - 125 names - built 2026-12-26 07:37 UTC
 ! False positive? https://kubehive.net/delist
 ! Licence: CC BY 4.0
 ||916downloader.xyz^
@@ -12,6 +12,7 @@
 ||ankhcore.app^
 ||apextune.vip^
 ||arazpaay.online^
+||askupsxroupa.info^
 ||aspthx26x.sbs^
 ||atharpanel.store^
 ||audiotwin.link^
@@ -19,6 +20,7 @@
 ||bepxl.online^
 ||bepxs.online^
 ||betflix321.online^
+||betgkes.site^
 ||bobayptg.top^
 ||bordereauxleo.cloud^
 ||bot-trading.shop^
@@ -29,10 +31,14 @@
 ||clawsy.app^
 ||clickfix.fun^
 ||cogworkdynamics.live^
+||coludsolutions.info^
+||coludsolutions.xyz^
 ||competitii.online^
 ||d77cf.com^
+||dennymichael.net^
 ||discomoney.xyz^
 ||driftwillow.cyou^
+||erub-erub.site^
 ||esteam.vip^
 ||expulse1.xyz^
 ||facinaty.online^
@@ -51,14 +57,17 @@
 ||gcash.fun^
 ||genzsmm.site^
 ||getsv1.top^
+||gfxclick.shop^
 ||ggzjjk.top^
 ||ghnorua.space^
 ||giftcardbalancechecker.store^
 ||goglesa.shop^
 ||gommes.online^
 ||goodshepherdsloanil.org^
+||green-volt.shop^
 ||grimmlabs.tech^
 ||gsm593servercloud.top^
+||gsnointrestloanappform.org^
 ||herskinritual.buzz^
 ||hzgj.vip^
 ||idapp.site^
@@ -71,6 +80,9 @@
 ||kabir-it.tech^
 ||kaistore.site^
 ||kamerunvizesi.xyz^
+||kinetic.sbs^
+||kovron.ru^
+||laindustriadelaempanada.shop^
 ||livegala.app^
 ||mafoundation.net^
 ||mart3user8936-walmats.live^
@@ -81,6 +93,7 @@
 ||mutuelscreemwoupapsdur.site^
 ||neuroavatar.shop^
 ||nilsgoodshep.org^
+||nilssalvationarmy.org^
 ||nskannallezy.site^
 ||openhand.space^
 ||ozzle.app^
@@ -100,6 +113,7 @@
 ||simpleboosts.xyz^
 ||spotube.store^
 ||storagecentermonitor.org^
+||storegtavi.cloud^
 ||streamershub.online^
 ||sunbox.website^
 ||sv1.website^
@@ -108,6 +122,7 @@
 ||thedrownedworld.xyz^
 ||tipsaffiliate.shop^
 ||toklob.online^
+||tomshop.top^
 ||topicone.shop^
 ||trx1.lol^
 ||tzurix.tech^
