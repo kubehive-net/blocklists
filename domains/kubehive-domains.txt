@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 110 names - built 2026-12-25 07:40 UTC
+# KubeHive domain blocklist (all) - 125 names - built 2026-12-26 07:37 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -9,6 +9,7 @@ aimote.net
 ankhcore.app
 apextune.vip
 arazpaay.online
+askupsxroupa.info
 aspthx26x.sbs
 atharpanel.store
 audiotwin.link
@@ -16,6 +17,7 @@ ayymardesk.online
 bepxl.online
 bepxs.online
 betflix321.online
+betgkes.site
 bobayptg.top
 bordereauxleo.cloud
 bot-trading.shop
@@ -26,10 +28,14 @@ cidduck.xyz
 clawsy.app
 clickfix.fun
 cogworkdynamics.live
+coludsolutions.info
+coludsolutions.xyz
 competitii.online
 d77cf.com
+dennymichael.net
 discomoney.xyz
 driftwillow.cyou
+erub-erub.site
 esteam.vip
 expulse1.xyz
 facinaty.online
@@ -48,14 +54,17 @@ gamebonusbox.site
 gcash.fun
 genzsmm.site
 getsv1.top
+gfxclick.shop
 ggzjjk.top
 ghnorua.space
 giftcardbalancechecker.store
 goglesa.shop
 gommes.online
 goodshepherdsloanil.org
+green-volt.shop
 grimmlabs.tech
 gsm593servercloud.top
+gsnointrestloanappform.org
 herskinritual.buzz
 hzgj.vip
 idapp.site
@@ -68,6 +77,9 @@ joox.site
 kabir-it.tech
 kaistore.site
 kamerunvizesi.xyz
+kinetic.sbs
+kovron.ru
+laindustriadelaempanada.shop
 livegala.app
 mafoundation.net
 mart3user8936-walmats.live
@@ -78,6 +90,7 @@ mloto188.link
 mutuelscreemwoupapsdur.site
 neuroavatar.shop
 nilsgoodshep.org
+nilssalvationarmy.org
 nskannallezy.site
 openhand.space
 ozzle.app
@@ -97,6 +110,7 @@ shoproman.net
 simpleboosts.xyz
 spotube.store
 storagecentermonitor.org
+storegtavi.cloud
 streamershub.online
 sunbox.website
 sv1.website
@@ -105,6 +119,7 @@ tgtopone.app
 thedrownedworld.xyz
 tipsaffiliate.shop
 toklob.online
+tomshop.top
 topicone.shop
 trx1.lol
 tzurix.tech
