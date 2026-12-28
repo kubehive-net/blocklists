@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 125 names - built 2026-12-26 07:37 UTC
+# KubeHive domain blocklist (all) - 141 names - built 2026-12-27 07:40 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -22,6 +22,7 @@
 0.0.0.0 bordereauxleo.cloud
 0.0.0.0 bot-trading.shop
 0.0.0.0 bravemeadow.icu
+0.0.0.0 c2ccard.top
 0.0.0.0 carplayvideo.app
 0.0.0.0 chayform.site
 0.0.0.0 cidduck.xyz
@@ -32,6 +33,7 @@
 0.0.0.0 coludsolutions.xyz
 0.0.0.0 competitii.online
 0.0.0.0 d77cf.com
+0.0.0.0 darkmobin.xyz
 0.0.0.0 dennymichael.net
 0.0.0.0 discomoney.xyz
 0.0.0.0 driftwillow.cyou
@@ -48,10 +50,14 @@
 0.0.0.0 fetchbot.online
 0.0.0.0 fgchh.live
 0.0.0.0 fizbase.org
+0.0.0.0 floybynafees.site
+0.0.0.0 freechatindia.online
+0.0.0.0 freeios.top
 0.0.0.0 frgblx.xyz
 0.0.0.0 fuxresell.xyz
 0.0.0.0 gamebonusbox.site
 0.0.0.0 gcash.fun
+0.0.0.0 gdeck.cloud
 0.0.0.0 genzsmm.site
 0.0.0.0 getsv1.top
 0.0.0.0 gfxclick.shop
@@ -81,12 +87,16 @@
 0.0.0.0 kovron.ru
 0.0.0.0 laindustriadelaempanada.shop
 0.0.0.0 livegala.app
+0.0.0.0 loanpotral.site
 0.0.0.0 mafoundation.net
 0.0.0.0 mart3user8936-walmats.live
+0.0.0.0 mcplatform.site
+0.0.0.0 merimovs.tech
 0.0.0.0 minhasecretariadaflavia.online
 0.0.0.0 mixfinds.shop
 0.0.0.0 mloto188.club
 0.0.0.0 mloto188.link
+0.0.0.0 mriya-home.com.ua
 0.0.0.0 mutuelscreemwoupapsdur.site
 0.0.0.0 neuroavatar.shop
 0.0.0.0 nilsgoodshep.org
@@ -99,15 +109,20 @@
 0.0.0.0 parstokathizmetler.online
 0.0.0.0 pcupdate.space
 0.0.0.0 puppys.click
+0.0.0.0 radam.cc
 0.0.0.0 randomngon.click
 0.0.0.0 rechargeinbox.online
+0.0.0.0 restaurante75.com.mx
 0.0.0.0 rezillikler.online
 0.0.0.0 rgwr.net
+0.0.0.0 rio.org.ua
 0.0.0.0 rosaclothes.cloud
+0.0.0.0 serenture.store
 0.0.0.0 sgcode.app
 0.0.0.0 shaheenai.net
 0.0.0.0 shoproman.net
 0.0.0.0 simpleboosts.xyz
+0.0.0.0 sosee.fun
 0.0.0.0 spotube.store
 0.0.0.0 storagecentermonitor.org
 0.0.0.0 storegtavi.cloud
@@ -126,5 +141,6 @@
 0.0.0.0 vinceconsulting.top
 0.0.0.0 vipboost.site
 0.0.0.0 wbhhduuje.click
+0.0.0.0 whatz.top
 0.0.0.0 xn--b3c8aa4bxb3ar8gg9f.online
 0.0.0.0 yanemamont.space
