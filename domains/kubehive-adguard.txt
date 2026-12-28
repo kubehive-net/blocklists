@@ -2,8 +2,8 @@
 ! Description: Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 ! Homepage: https://kubehive.net/lists#domains
 ! Expires: 1 day
-! Last modified: 2026-12-26T07:37:54+00:00
-! KubeHive domain blocklist (all) - 125 names - built 2026-12-26 07:37 UTC
+! Last modified: 2026-12-27T07:40:24+00:00
+! KubeHive domain blocklist (all) - 141 names - built 2026-12-27 07:40 UTC
 ! False positive? https://kubehive.net/delist
 ! Licence: CC BY 4.0
 ||916downloader.xyz^
@@ -25,6 +25,7 @@
 ||bordereauxleo.cloud^
 ||bot-trading.shop^
 ||bravemeadow.icu^
+||c2ccard.top^
 ||carplayvideo.app^
 ||chayform.site^
 ||cidduck.xyz^
@@ -35,6 +36,7 @@
 ||coludsolutions.xyz^
 ||competitii.online^
 ||d77cf.com^
+||darkmobin.xyz^
 ||dennymichael.net^
 ||discomoney.xyz^
 ||driftwillow.cyou^
@@ -51,10 +53,14 @@
 ||fetchbot.online^
 ||fgchh.live^
 ||fizbase.org^
+||floybynafees.site^
+||freechatindia.online^
+||freeios.top^
 ||frgblx.xyz^
 ||fuxresell.xyz^
 ||gamebonusbox.site^
 ||gcash.fun^
+||gdeck.cloud^
 ||genzsmm.site^
 ||getsv1.top^
 ||gfxclick.shop^
@@ -84,12 +90,16 @@
 ||kovron.ru^
 ||laindustriadelaempanada.shop^
 ||livegala.app^
+||loanpotral.site^
 ||mafoundation.net^
 ||mart3user8936-walmats.live^
+||mcplatform.site^
+||merimovs.tech^
 ||minhasecretariadaflavia.online^
 ||mixfinds.shop^
 ||mloto188.club^
 ||mloto188.link^
+||mriya-home.com.ua^
 ||mutuelscreemwoupapsdur.site^
 ||neuroavatar.shop^
 ||nilsgoodshep.org^
@@ -102,15 +112,20 @@
 ||parstokathizmetler.online^
 ||pcupdate.space^
 ||puppys.click^
+||radam.cc^
 ||randomngon.click^
 ||rechargeinbox.online^
+||restaurante75.com.mx^
 ||rezillikler.online^
 ||rgwr.net^
+||rio.org.ua^
 ||rosaclothes.cloud^
+||serenture.store^
 ||sgcode.app^
 ||shaheenai.net^
 ||shoproman.net^
 ||simpleboosts.xyz^
+||sosee.fun^
 ||spotube.store^
 ||storagecentermonitor.org^
 ||storegtavi.cloud^
@@ -129,5 +144,6 @@
 ||vinceconsulting.top^
 ||vipboost.site^
 ||wbhhduuje.click^
+||whatz.top^
 ||xn--b3c8aa4bxb3ar8gg9f.online^
 ||yanemamont.space^
