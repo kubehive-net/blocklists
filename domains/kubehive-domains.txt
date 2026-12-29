@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 141 names - built 2026-12-27 07:40 UTC
+# KubeHive domain blocklist (all) - 151 names - built 2026-12-28 07:42 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -14,6 +14,7 @@ aspthx26x.sbs
 atharpanel.store
 audiotwin.link
 ayymardesk.online
+beetreply.tech
 bepxl.online
 bepxs.online
 betflix321.online
@@ -32,17 +33,18 @@ cogworkdynamics.live
 coludsolutions.info
 coludsolutions.xyz
 competitii.online
-d77cf.com
 darkmobin.xyz
 dennymichael.net
 discomoney.xyz
 driftwillow.cyou
+driveflix.online
 erub-erub.site
 esteam.vip
 expulse1.xyz
 facinaty.online
 fafabong56.top
 fafabong57.top
+fafasuper874.top
 fahimahomadshihab.site
 fancyworks.site
 fanklub.site
@@ -58,6 +60,7 @@ fuxresell.xyz
 gamebonusbox.site
 gcash.fun
 gdeck.cloud
+gearmanagement.app
 genzsmm.site
 getsv1.top
 gfxclick.shop
@@ -94,10 +97,11 @@ mcplatform.site
 merimovs.tech
 minhasecretariadaflavia.online
 mixfinds.shop
+mloto188.biz
 mloto188.club
 mloto188.link
-mriya-home.com.ua
 mutuelscreemwoupapsdur.site
+nanolaroma.shop
 neuroavatar.shop
 nilsgoodshep.org
 nilssalvationarmy.org
@@ -108,6 +112,7 @@ palace-casino.fun
 paradice.lol
 parstokathizmetler.online
 pcupdate.space
+phunxamtainha.shop
 puppys.click
 radam.cc
 randomngon.click
@@ -122,13 +127,16 @@ sgcode.app
 shaheenai.net
 shoproman.net
 simpleboosts.xyz
+skinstagrow.in
+slimwin.com
 sosee.fun
 spotube.store
+sssmp.info
 storagecentermonitor.org
-storegtavi.cloud
 streamershub.online
 sunbox.website
 sv1.website
+svarogmedia.com
 tech-server.shop
 tgtopone.app
 thedrownedworld.xyz
@@ -142,5 +150,7 @@ vinceconsulting.top
 vipboost.site
 wbhhduuje.click
 whatz.top
+wild777bonus.site
 xn--b3c8aa4bxb3ar8gg9f.online
+xn--jk1b0qu5ukjdl5a.kr
 yanemamont.space
