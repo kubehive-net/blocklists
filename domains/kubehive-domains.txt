@@ -1,13 +1,16 @@
-# KubeHive domain blocklist (all) - 151 names - built 2026-12-28 07:42 UTC
+# KubeHive domain blocklist (all) - 164 names - built 2026-12-29 08:30 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
 # Licence: CC BY 4.0
 916downloader.xyz
 abcquality.online
+adilabadboxcricket.com
+agroxys.com.br
 aimote.net
 ankhcore.app
 apextune.vip
+api-key.shop
 arazpaay.online
 askupsxroupa.info
 aspthx26x.sbs
@@ -25,7 +28,12 @@ bot-trading.shop
 bravemeadow.icu
 c2ccard.top
 carplayvideo.app
+cashmarket.net
+ccmtune.fr
+centrocorpodent.es
+cesarpanel.tech
 chayform.site
+christitustool.org
 cidduck.xyz
 clawsy.app
 clickfix.fun
@@ -49,6 +57,7 @@ fahimahomadshihab.site
 fancyworks.site
 fanklub.site
 feedlint.app
+feiniaoyunkong.store
 fetchbot.online
 fgchh.live
 fizbase.org
@@ -82,6 +91,7 @@ indiangirls18ksk.cyou
 ineasy.site
 instagrarn.space
 i-tv.top
+jahazpro.site
 joox.site
 kabir-it.tech
 kaistore.site
@@ -116,12 +126,13 @@ phunxamtainha.shop
 puppys.click
 radam.cc
 randomngon.click
+realforum.site
 rechargeinbox.online
-restaurante75.com.mx
 rezillikler.online
 rgwr.net
 rio.org.ua
 rosaclothes.cloud
+sber-bank.sbs
 serenture.store
 sgcode.app
 shaheenai.net
@@ -138,13 +149,15 @@ sunbox.website
 sv1.website
 svarogmedia.com
 tech-server.shop
+tgdesteksupportpy.online
+tg-login.org
 tgtopone.app
 thedrownedworld.xyz
+thekulas.net
 tipsaffiliate.shop
 toklob.online
 tomshop.top
 topicone.shop
-trx1.lol
 tzurix.tech
 vinceconsulting.top
 vipboost.site
