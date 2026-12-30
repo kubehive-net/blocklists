@@ -1,13 +1,16 @@
-# KubeHive domain blocklist (all) - 151 names - built 2026-12-28 07:42 UTC
+# KubeHive domain blocklist (all) - 164 names - built 2026-12-29 08:30 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
 # Licence: CC BY 4.0
 0.0.0.0 916downloader.xyz
 0.0.0.0 abcquality.online
+0.0.0.0 adilabadboxcricket.com
+0.0.0.0 agroxys.com.br
 0.0.0.0 aimote.net
 0.0.0.0 ankhcore.app
 0.0.0.0 apextune.vip
+0.0.0.0 api-key.shop
 0.0.0.0 arazpaay.online
 0.0.0.0 askupsxroupa.info
 0.0.0.0 aspthx26x.sbs
@@ -25,7 +28,12 @@
 0.0.0.0 bravemeadow.icu
 0.0.0.0 c2ccard.top
 0.0.0.0 carplayvideo.app
+0.0.0.0 cashmarket.net
+0.0.0.0 ccmtune.fr
+0.0.0.0 centrocorpodent.es
+0.0.0.0 cesarpanel.tech
 0.0.0.0 chayform.site
+0.0.0.0 christitustool.org
 0.0.0.0 cidduck.xyz
 0.0.0.0 clawsy.app
 0.0.0.0 clickfix.fun
@@ -49,6 +57,7 @@
 0.0.0.0 fancyworks.site
 0.0.0.0 fanklub.site
 0.0.0.0 feedlint.app
+0.0.0.0 feiniaoyunkong.store
 0.0.0.0 fetchbot.online
 0.0.0.0 fgchh.live
 0.0.0.0 fizbase.org
@@ -82,6 +91,7 @@
 0.0.0.0 ineasy.site
 0.0.0.0 instagrarn.space
 0.0.0.0 i-tv.top
+0.0.0.0 jahazpro.site
 0.0.0.0 joox.site
 0.0.0.0 kabir-it.tech
 0.0.0.0 kaistore.site
@@ -116,12 +126,13 @@
 0.0.0.0 puppys.click
 0.0.0.0 radam.cc
 0.0.0.0 randomngon.click
+0.0.0.0 realforum.site
 0.0.0.0 rechargeinbox.online
-0.0.0.0 restaurante75.com.mx
 0.0.0.0 rezillikler.online
 0.0.0.0 rgwr.net
 0.0.0.0 rio.org.ua
 0.0.0.0 rosaclothes.cloud
+0.0.0.0 sber-bank.sbs
 0.0.0.0 serenture.store
 0.0.0.0 sgcode.app
 0.0.0.0 shaheenai.net
@@ -138,13 +149,15 @@
 0.0.0.0 sv1.website
 0.0.0.0 svarogmedia.com
 0.0.0.0 tech-server.shop
+0.0.0.0 tgdesteksupportpy.online
+0.0.0.0 tg-login.org
 0.0.0.0 tgtopone.app
 0.0.0.0 thedrownedworld.xyz
+0.0.0.0 thekulas.net
 0.0.0.0 tipsaffiliate.shop
 0.0.0.0 toklob.online
 0.0.0.0 tomshop.top
 0.0.0.0 topicone.shop
-0.0.0.0 trx1.lol
 0.0.0.0 tzurix.tech
 0.0.0.0 vinceconsulting.top
 0.0.0.0 vipboost.site
