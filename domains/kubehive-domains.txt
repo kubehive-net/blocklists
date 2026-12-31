@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 164 names - built 2026-12-29 08:30 UTC
+# KubeHive domain blocklist (all) - 172 names - built 2026-12-30 07:46 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -6,7 +6,6 @@
 916downloader.xyz
 abcquality.online
 adilabadboxcricket.com
-agroxys.com.br
 aimote.net
 ankhcore.app
 apextune.vip
@@ -33,6 +32,7 @@ ccmtune.fr
 centrocorpodent.es
 cesarpanel.tech
 chayform.site
+check-live.app
 christitustool.org
 cidduck.xyz
 clawsy.app
@@ -46,6 +46,7 @@ dennymichael.net
 discomoney.xyz
 driftwillow.cyou
 driveflix.online
+dzcard.store
 erub-erub.site
 esteam.vip
 expulse1.xyz
@@ -65,6 +66,7 @@ floybynafees.site
 freechatindia.online
 freeios.top
 frgblx.xyz
+funtime-leak.top
 fuxresell.xyz
 gamebonusbox.site
 gcash.fun
@@ -84,6 +86,7 @@ grimmlabs.tech
 gsm593servercloud.top
 gsnointrestloanappform.org
 herskinritual.buzz
+holycrystal.eu
 hzgj.vip
 idapp.site
 idlewave.xyz
@@ -96,6 +99,8 @@ joox.site
 kabir-it.tech
 kaistore.site
 kamerunvizesi.xyz
+khandal.cc
+khandal.xyz
 kinetic.sbs
 kovron.ru
 laindustriadelaempanada.shop
@@ -114,9 +119,10 @@ mutuelscreemwoupapsdur.site
 nanolaroma.shop
 neuroavatar.shop
 nilsgoodshep.org
-nilssalvationarmy.org
 nskannallezy.site
+nxtgenfunded.app
 openhand.space
+overnacapital.fun
 ozzle.app
 palace-casino.fun
 paradice.lol
@@ -146,6 +152,7 @@ sssmp.info
 storagecentermonitor.org
 streamershub.online
 sunbox.website
+super801.top
 sv1.website
 svarogmedia.com
 tech-server.shop
@@ -161,6 +168,7 @@ topicone.shop
 tzurix.tech
 vinceconsulting.top
 vipboost.site
+vudsxx1.site
 wbhhduuje.click
 whatz.top
 wild777bonus.site
