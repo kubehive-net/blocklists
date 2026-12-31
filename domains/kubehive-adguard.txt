@@ -2,14 +2,13 @@
 ! Description: Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 ! Homepage: https://kubehive.net/lists#domains
 ! Expires: 1 day
-! Last modified: 2026-12-29T08:30:58+00:00
-! KubeHive domain blocklist (all) - 164 names - built 2026-12-29 08:30 UTC
+! Last modified: 2026-12-30T07:46:51+00:00
+! KubeHive domain blocklist (all) - 172 names - built 2026-12-30 07:46 UTC
 ! False positive? https://kubehive.net/delist
 ! Licence: CC BY 4.0
 ||916downloader.xyz^
 ||abcquality.online^
 ||adilabadboxcricket.com^
-||agroxys.com.br^
 ||aimote.net^
 ||ankhcore.app^
 ||apextune.vip^
@@ -36,6 +35,7 @@
 ||centrocorpodent.es^
 ||cesarpanel.tech^
 ||chayform.site^
+||check-live.app^
 ||christitustool.org^
 ||cidduck.xyz^
 ||clawsy.app^
@@ -49,6 +49,7 @@
 ||discomoney.xyz^
 ||driftwillow.cyou^
 ||driveflix.online^
+||dzcard.store^
 ||erub-erub.site^
 ||esteam.vip^
 ||expulse1.xyz^
@@ -68,6 +69,7 @@
 ||freechatindia.online^
 ||freeios.top^
 ||frgblx.xyz^
+||funtime-leak.top^
 ||fuxresell.xyz^
 ||gamebonusbox.site^
 ||gcash.fun^
@@ -87,6 +89,7 @@
 ||gsm593servercloud.top^
 ||gsnointrestloanappform.org^
 ||herskinritual.buzz^
+||holycrystal.eu^
 ||hzgj.vip^
 ||idapp.site^
 ||idlewave.xyz^
@@ -99,6 +102,8 @@
 ||kabir-it.tech^
 ||kaistore.site^
 ||kamerunvizesi.xyz^
+||khandal.cc^
+||khandal.xyz^
 ||kinetic.sbs^
 ||kovron.ru^
 ||laindustriadelaempanada.shop^
@@ -117,9 +122,10 @@
 ||nanolaroma.shop^
 ||neuroavatar.shop^
 ||nilsgoodshep.org^
-||nilssalvationarmy.org^
 ||nskannallezy.site^
+||nxtgenfunded.app^
 ||openhand.space^
+||overnacapital.fun^
 ||ozzle.app^
 ||palace-casino.fun^
 ||paradice.lol^
@@ -149,6 +155,7 @@
 ||storagecentermonitor.org^
 ||streamershub.online^
 ||sunbox.website^
+||super801.top^
 ||sv1.website^
 ||svarogmedia.com^
 ||tech-server.shop^
@@ -164,6 +171,7 @@
 ||tzurix.tech^
 ||vinceconsulting.top^
 ||vipboost.site^
+||vudsxx1.site^
 ||wbhhduuje.click^
 ||whatz.top^
 ||wild777bonus.site^
