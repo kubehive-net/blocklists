@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 164 names - built 2026-12-29 08:30 UTC
+# KubeHive domain blocklist (all) - 172 names - built 2026-12-30 07:46 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -6,7 +6,6 @@
 0.0.0.0 916downloader.xyz
 0.0.0.0 abcquality.online
 0.0.0.0 adilabadboxcricket.com
-0.0.0.0 agroxys.com.br
 0.0.0.0 aimote.net
 0.0.0.0 ankhcore.app
 0.0.0.0 apextune.vip
@@ -33,6 +32,7 @@
 0.0.0.0 centrocorpodent.es
 0.0.0.0 cesarpanel.tech
 0.0.0.0 chayform.site
+0.0.0.0 check-live.app
 0.0.0.0 christitustool.org
 0.0.0.0 cidduck.xyz
 0.0.0.0 clawsy.app
@@ -46,6 +46,7 @@
 0.0.0.0 discomoney.xyz
 0.0.0.0 driftwillow.cyou
 0.0.0.0 driveflix.online
+0.0.0.0 dzcard.store
 0.0.0.0 erub-erub.site
 0.0.0.0 esteam.vip
 0.0.0.0 expulse1.xyz
@@ -65,6 +66,7 @@
 0.0.0.0 freechatindia.online
 0.0.0.0 freeios.top
 0.0.0.0 frgblx.xyz
+0.0.0.0 funtime-leak.top
 0.0.0.0 fuxresell.xyz
 0.0.0.0 gamebonusbox.site
 0.0.0.0 gcash.fun
@@ -84,6 +86,7 @@
 0.0.0.0 gsm593servercloud.top
 0.0.0.0 gsnointrestloanappform.org
 0.0.0.0 herskinritual.buzz
+0.0.0.0 holycrystal.eu
 0.0.0.0 hzgj.vip
 0.0.0.0 idapp.site
 0.0.0.0 idlewave.xyz
@@ -96,6 +99,8 @@
 0.0.0.0 kabir-it.tech
 0.0.0.0 kaistore.site
 0.0.0.0 kamerunvizesi.xyz
+0.0.0.0 khandal.cc
+0.0.0.0 khandal.xyz
 0.0.0.0 kinetic.sbs
 0.0.0.0 kovron.ru
 0.0.0.0 laindustriadelaempanada.shop
@@ -114,9 +119,10 @@
 0.0.0.0 nanolaroma.shop
 0.0.0.0 neuroavatar.shop
 0.0.0.0 nilsgoodshep.org
-0.0.0.0 nilssalvationarmy.org
 0.0.0.0 nskannallezy.site
+0.0.0.0 nxtgenfunded.app
 0.0.0.0 openhand.space
+0.0.0.0 overnacapital.fun
 0.0.0.0 ozzle.app
 0.0.0.0 palace-casino.fun
 0.0.0.0 paradice.lol
@@ -146,6 +152,7 @@
 0.0.0.0 storagecentermonitor.org
 0.0.0.0 streamershub.online
 0.0.0.0 sunbox.website
+0.0.0.0 super801.top
 0.0.0.0 sv1.website
 0.0.0.0 svarogmedia.com
 0.0.0.0 tech-server.shop
@@ -161,6 +168,7 @@
 0.0.0.0 tzurix.tech
 0.0.0.0 vinceconsulting.top
 0.0.0.0 vipboost.site
+0.0.0.0 vudsxx1.site
 0.0.0.0 wbhhduuje.click
 0.0.0.0 whatz.top
 0.0.0.0 wild777bonus.site
