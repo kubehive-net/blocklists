@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 172 names - built 2026-12-30 07:46 UTC
+# KubeHive domain blocklist (all) - 180 names - built 2026-12-31 08:33 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -90,8 +90,10 @@
 0.0.0.0 hzgj.vip
 0.0.0.0 idapp.site
 0.0.0.0 idlewave.xyz
+0.0.0.0 imistore.site
 0.0.0.0 indiangirls18ksk.cyou
 0.0.0.0 ineasy.site
+0.0.0.0 insaa.sbs
 0.0.0.0 instagrarn.space
 0.0.0.0 i-tv.top
 0.0.0.0 jahazpro.site
@@ -99,17 +101,21 @@
 0.0.0.0 kabir-it.tech
 0.0.0.0 kaistore.site
 0.0.0.0 kamerunvizesi.xyz
-0.0.0.0 khandal.cc
 0.0.0.0 khandal.xyz
 0.0.0.0 kinetic.sbs
-0.0.0.0 kovron.ru
 0.0.0.0 laindustriadelaempanada.shop
 0.0.0.0 livegala.app
 0.0.0.0 loanpotral.site
 0.0.0.0 mafoundation.net
+0.0.0.0 manico.online
 0.0.0.0 mart3user8936-walmats.live
+0.0.0.0 martinuvzivot.cz
 0.0.0.0 mcplatform.site
+0.0.0.0 menma.top
 0.0.0.0 merimovs.tech
+0.0.0.0 meuzapflow.tech
+0.0.0.0 mikejsavage.co.uk
+0.0.0.0 mikituki.com
 0.0.0.0 minhasecretariadaflavia.online
 0.0.0.0 mixfinds.shop
 0.0.0.0 mloto188.biz
@@ -118,7 +124,6 @@
 0.0.0.0 mutuelscreemwoupapsdur.site
 0.0.0.0 nanolaroma.shop
 0.0.0.0 neuroavatar.shop
-0.0.0.0 nilsgoodshep.org
 0.0.0.0 nskannallezy.site
 0.0.0.0 nxtgenfunded.app
 0.0.0.0 openhand.space
@@ -127,9 +132,12 @@
 0.0.0.0 palace-casino.fun
 0.0.0.0 paradice.lol
 0.0.0.0 parstokathizmetler.online
+0.0.0.0 pc-streamvax.top
 0.0.0.0 pcupdate.space
 0.0.0.0 phunxamtainha.shop
+0.0.0.0 pruthvisriraj.tech
 0.0.0.0 puppys.click
+0.0.0.0 rabbids-test.me
 0.0.0.0 radam.cc
 0.0.0.0 randomngon.click
 0.0.0.0 realforum.site
@@ -154,7 +162,6 @@
 0.0.0.0 sunbox.website
 0.0.0.0 super801.top
 0.0.0.0 sv1.website
-0.0.0.0 svarogmedia.com
 0.0.0.0 tech-server.shop
 0.0.0.0 tgdesteksupportpy.online
 0.0.0.0 tg-login.org
@@ -172,6 +179,7 @@
 0.0.0.0 wbhhduuje.click
 0.0.0.0 whatz.top
 0.0.0.0 wild777bonus.site
+0.0.0.0 wodobuddy.vip
 0.0.0.0 xn--b3c8aa4bxb3ar8gg9f.online
 0.0.0.0 xn--jk1b0qu5ukjdl5a.kr
 0.0.0.0 yanemamont.space
