@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 172 names - built 2026-12-30 07:46 UTC
+# KubeHive domain blocklist (all) - 180 names - built 2026-12-31 08:33 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -90,8 +90,10 @@ holycrystal.eu
 hzgj.vip
 idapp.site
 idlewave.xyz
+imistore.site
 indiangirls18ksk.cyou
 ineasy.site
+insaa.sbs
 instagrarn.space
 i-tv.top
 jahazpro.site
@@ -99,17 +101,21 @@ joox.site
 kabir-it.tech
 kaistore.site
 kamerunvizesi.xyz
-khandal.cc
 khandal.xyz
 kinetic.sbs
-kovron.ru
 laindustriadelaempanada.shop
 livegala.app
 loanpotral.site
 mafoundation.net
+manico.online
 mart3user8936-walmats.live
+martinuvzivot.cz
 mcplatform.site
+menma.top
 merimovs.tech
+meuzapflow.tech
+mikejsavage.co.uk
+mikituki.com
 minhasecretariadaflavia.online
 mixfinds.shop
 mloto188.biz
@@ -118,7 +124,6 @@ mloto188.link
 mutuelscreemwoupapsdur.site
 nanolaroma.shop
 neuroavatar.shop
-nilsgoodshep.org
 nskannallezy.site
 nxtgenfunded.app
 openhand.space
@@ -127,9 +132,12 @@ ozzle.app
 palace-casino.fun
 paradice.lol
 parstokathizmetler.online
+pc-streamvax.top
 pcupdate.space
 phunxamtainha.shop
+pruthvisriraj.tech
 puppys.click
+rabbids-test.me
 radam.cc
 randomngon.click
 realforum.site
@@ -154,7 +162,6 @@ streamershub.online
 sunbox.website
 super801.top
 sv1.website
-svarogmedia.com
 tech-server.shop
 tgdesteksupportpy.online
 tg-login.org
@@ -172,6 +179,7 @@ vudsxx1.site
 wbhhduuje.click
 whatz.top
 wild777bonus.site
+wodobuddy.vip
 xn--b3c8aa4bxb3ar8gg9f.online
 xn--jk1b0qu5ukjdl5a.kr
 yanemamont.space
