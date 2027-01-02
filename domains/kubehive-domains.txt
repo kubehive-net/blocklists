@@ -1,4 +1,4 @@
-# KubeHive domain blocklist (all) - 180 names - built 2026-12-31 08:33 UTC
+# KubeHive domain blocklist (all) - 180 names - built 2027-01-01 07:47 UTC
 # Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 # Rules and other formats: https://kubehive.net/lists#domains
 # False positive? https://kubehive.net/delist
@@ -85,6 +85,7 @@ green-volt.shop
 grimmlabs.tech
 gsm593servercloud.top
 gsnointrestloanappform.org
+haplife.top
 herskinritual.buzz
 holycrystal.eu
 hzgj.vip
@@ -114,7 +115,6 @@ mcplatform.site
 menma.top
 merimovs.tech
 meuzapflow.tech
-mikejsavage.co.uk
 mikituki.com
 minhasecretariadaflavia.online
 mixfinds.shop
@@ -138,13 +138,12 @@ phunxamtainha.shop
 pruthvisriraj.tech
 puppys.click
 rabbids-test.me
-radam.cc
 randomngon.click
 realforum.site
 rechargeinbox.online
 rezillikler.online
 rgwr.net
-rio.org.ua
+robloxy.online
 rosaclothes.cloud
 sber-bank.sbs
 serenture.store
@@ -172,6 +171,7 @@ tipsaffiliate.shop
 toklob.online
 tomshop.top
 topicone.shop
+trustpositif-mt.site
 tzurix.tech
 vinceconsulting.top
 vipboost.site
