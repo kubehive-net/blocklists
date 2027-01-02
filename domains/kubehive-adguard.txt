@@ -2,8 +2,8 @@
 ! Description: Malware hosts seen by our own honeypot sensors, phishing pages and wallet drainers found on home pages.
 ! Homepage: https://kubehive.net/lists#domains
 ! Expires: 1 day
-! Last modified: 2026-12-31T08:33:17+00:00
-! KubeHive domain blocklist (all) - 180 names - built 2026-12-31 08:33 UTC
+! Last modified: 2027-01-01T07:47:46+00:00
+! KubeHive domain blocklist (all) - 180 names - built 2027-01-01 07:47 UTC
 ! False positive? https://kubehive.net/delist
 ! Licence: CC BY 4.0
 ||916downloader.xyz^
@@ -88,6 +88,7 @@
 ||grimmlabs.tech^
 ||gsm593servercloud.top^
 ||gsnointrestloanappform.org^
+||haplife.top^
 ||herskinritual.buzz^
 ||holycrystal.eu^
 ||hzgj.vip^
@@ -117,7 +118,6 @@
 ||menma.top^
 ||merimovs.tech^
 ||meuzapflow.tech^
-||mikejsavage.co.uk^
 ||mikituki.com^
 ||minhasecretariadaflavia.online^
 ||mixfinds.shop^
@@ -141,13 +141,12 @@
 ||pruthvisriraj.tech^
 ||puppys.click^
 ||rabbids-test.me^
-||radam.cc^
 ||randomngon.click^
 ||realforum.site^
 ||rechargeinbox.online^
 ||rezillikler.online^
 ||rgwr.net^
-||rio.org.ua^
+||robloxy.online^
 ||rosaclothes.cloud^
 ||sber-bank.sbs^
 ||serenture.store^
@@ -175,6 +174,7 @@
 ||toklob.online^
 ||tomshop.top^
 ||topicone.shop^
+||trustpositif-mt.site^
 ||tzurix.tech^
 ||vinceconsulting.top^
 ||vipboost.site^
